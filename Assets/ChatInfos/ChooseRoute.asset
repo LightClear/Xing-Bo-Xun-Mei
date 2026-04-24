@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52f8a25e0f3e85345883b773b7ae91eb, type: 3}
+  m_Name: ChooseRoute
+  m_EditorClassIdentifier: 
+  chatBoxText:
+  - "\u4F60\u7684\u6B65\u5B50\u90FD\u5E26\u98CE\u4E86\u5462\uFF0C\u662F\u60F3\u5FEB\u70B9\u89C1\u5230\u90A3\u6735\u7B49\u4F60\u5DF2\u4E45\u73AB\u7470\u5427\uFF1F\u6211\u521A\u597D\u53D1\u73B0\u4E86\u4E00\u6761\u66F4\u8FD1\u7684\u661F\u8DEF\uFF0C\u80FD\u8BA9\u4F60\u66F4\u5FEB\u4E00\u4E9B\u3002\u8981\u8BD5\u8BD5\u5417\uFF1F"
+  foxImageType: 2
+  buttonTexts:
+  - "\u8981"
+  - "\u4E0D\u8981"
+  audioClip: {fileID: 0}
+  nexts:
+  - {fileID: 11400000, guid: c66317150be1607498d2406915b493cc, type: 2}
+  - {fileID: 11400000, guid: dc37c18b0801de044a09bad6d451ab03, type: 2}
+  invokeActionOnly: 0
+  canSkip: 0
+  canContinue: 0

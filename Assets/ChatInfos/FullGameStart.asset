@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52f8a25e0f3e85345883b773b7ae91eb, type: 3}
+  m_Name: FullGameStart
+  m_EditorClassIdentifier: 
+  chatBoxText: []
+  foxImageType: 1
+  buttonTexts:
+  - "\u6E38\u620F\u7684\u76EE\u6807"
+  - "\u62FC\u56FE\u7684\u4F5C\u7528"
+  - "\u7BDD\u706B\u4E0E\u6307\u5F15"
+  audioClip: {fileID: 0}
+  nexts:
+  - {fileID: 11400000, guid: 1a8c1074631293c4b8b414640462370d, type: 2}
+  - {fileID: 11400000, guid: 5417f9c3e8dc56347a6ce68ec5e86a90, type: 2}
+  - {fileID: 11400000, guid: 4f8236eae14b0ed4c9fdb39b32d1b770, type: 2}
+  invokeActionOnly: 0
+  canSkip: 1
+  canContinue: 0
